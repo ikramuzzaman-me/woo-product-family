@@ -1,0 +1,19 @@
+/* Admin styles for Family Manager - minimal but polished for Phase 2 */
+
+.wpfp-family-manager .wpfp-card {
+	background: #fff;
+	padding: 18px;
+	border-radius: 8px;
+	box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+
+.wpfp-family-manager .wpfp-product-item .wpfp-remove-product {
+	margin-left: 12px;
+}
+
+.wpfp-sortable-placeholder {
+	background: #f7f7f7;
+	border: 1px dashed #ddd;
+	height: 48px;
+	margin: 4px 0;
+}

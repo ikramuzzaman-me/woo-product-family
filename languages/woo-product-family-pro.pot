@@ -1,0 +1,70 @@
+# POT file for Woo Product Family Pro
+# Created: 2026-07-18
+msgid ""
+msgstr ""
+"Project-Id-Version: Woo Product Family Pro 1.0.0\n"
+"POT-Creation-Date: 2026-07-18 00:00+0000\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/admin/admin-menu.php:...
+msgid "Product Family"
+msgstr ""
+
+#: includes/templates/admin/dashboard.php:...
+msgid "Welcome to Woo Product Family Pro – the plugin foundation is installed. In the next phase we will add the Product Family taxonomy, CRUD, product assignment, and ordering features."
+msgstr ""
+
+#: includes/templates/frontend/product-layout.php:...
+msgid "Test Result"
+msgstr ""
+
+#: includes/templates/frontend/partials/gallery.php:...
+msgid "Product images"
+msgstr ""
+
+#: includes/templates/frontend/partials/gallery.php:...
+msgid "Product thumbnails"
+msgstr ""
+
+#: includes/templates/frontend/partials/gallery.php:...
+msgid "View image: %s"
+msgstr ""
+
+#: includes/ajax/product-ajax.php:...
+msgid "No quantity discounts configured."
+msgstr ""
+
+#: includes/admin/settings/class-settings-manager.php:...
+msgid "Enable Frontend Switcher"
+msgstr ""
+
+#: includes/admin/settings/class-settings-manager.php:...
+msgid "Enable Quantity Discounts"
+msgstr ""
+
+#: includes/admin/settings/class-settings-manager.php:...
+msgid "Primary Color"
+msgstr ""
+
+#: includes/admin/settings/class-settings-manager.php:...
+msgid "Secondary Color"
+msgstr ""
+
+#: includes/admin/settings/class-settings-manager.php:...
+msgid "Border Radius (px)"
+msgstr ""
+
+#: includes/admin/settings/class-settings-manager.php:...
+msgid "Base Font Family"
+msgstr ""
+
+#: includes/admin/settings/class-settings-manager.php:...
+msgid "Tablet Font Size (px)"
+msgstr ""
+
+#: includes/admin/settings/class-settings-manager.php:...
+msgid "Mobile Font Size (px)"
+msgstr ""
